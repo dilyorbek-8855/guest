@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Guest" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- your normal app theme -->
+    </style>
+
+    <!-- Splash theme for API < 31 -->
+    <style name="Theme.Guest.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="postSplashScreenTheme">@style/Theme.Guest</item>
+    </style>
+
+</resources>
